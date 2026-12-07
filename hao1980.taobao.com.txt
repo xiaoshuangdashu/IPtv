@@ -2,7 +2,7 @@
  //"spider": "http://d.kstore.dev/download/8240/%E9%87%91%E7%89%8C.jar",
 "wallpaper": "https://gitee.com/yanglongxiang/my/raw/master/%E5%A3%81%E7%BA%B8.png", 
 "logo":"https://gitee.com/yanglongxiang/my/raw/master/%E8%A3%81%E7%BC%9D%E5%A4%A7%E5%8F%94.gif", 
-"spider": "http://d.kstore.dev/download/8240/spider.jar",
+"spider": "https://dl.kstore.dev/download/8240/spider.jar",
 "lives":[ {"name": "🎀0快手号济宁裁缝大叔🎀电视直播0",
       "type": 0,
   
@@ -80,13 +80,13 @@
       "key": "斗量",
       "name": "南瓜｜极速",
       "type": 3,
-      "jar": "http://d.kstore.dev/download/8240/%E5%8D%97%E7%93%9C%E5%BD%B1%E8%A7%86.jar",
+      "jar": "https://dl.kstore.dev/download/8240/%E5%8D%97%E7%93%9C%E5%BD%B1%E8%A7%86.jar",
       "api": "csp_NanGua",
       "quickSearch": 0,
       "playerType": 2,
       "ext": "7lj763gg0939795i017ii486k512jkihhilg9g0h96j865740113"
     }, {"key":"腾优爱芒B","name":"丨APP丨影视","type":3,
- "api":"http://d.kstore.dev/download/8240/%E5%A4%AA%E4%B9%99%E5%BD%B1%E8%A7%86.py",
+ "api":"https://dl.kstore.dev/download/8240/%E5%A4%AA%E4%B9%99%E5%BD%B1%E8%A7%86.py",
  "playerType": 2,
 "filterable":1,
 "quickSearch":1,
@@ -695,7 +695,7 @@ http://cj.10010888.xyz/api.php/provide/vod",
       "key": "斗量",
       "name": "南瓜｜极速",
       "type": 3,
-        "jar": "http://d.kstore.dev/download/8240/%E5%8D%97%E7%93%9C%E5%BD%B1%E8%A7%86.jar",
+        "jar": "https://dl.kstore.dev/download/8240/%E5%8D%97%E7%93%9C%E5%BD%B1%E8%A7%86.jar",
       "api": "csp_NanGua",
       "quickSearch": 0,
       "playerType": 2,
@@ -717,7 +717,7 @@ http://cj.10010888.xyz/api.php/provide/vod",
 "key":"人人影视.py",
 "name":"🌴人人影视.py",
 "type":3,
-"api":"http://d.kstore.dev/download/8240/py_gimytv.py",
+"api":"https://dl.kstore.dev/download/8240/py_gimytv.py",
  "playerType": 2,
 "filterable":1,
 "quickSearch":1,
@@ -730,7 +730,7 @@ http://cj.10010888.xyz/api.php/provide/vod",
 "key":"YYMP3音乐网.py",
 "name":"🌴YY音乐网",
 "type":3,
-"api":"http://d.kstore.dev/download/8240/%E5%8D%8E%E6%95%B0.py",
+"api":"https://dl.kstore.dev/download/8240/%E5%8D%8E%E6%95%B0.py",
  "playerType": 2,
 "filterable":1,
 "quickSearch":1,
@@ -742,7 +742,7 @@ http://cj.10010888.xyz/api.php/provide/vod",
 "key":"华数",
 "name":"🌴华数影视",
 "type":3,
-"api":"http://d.kstore.dev/download/8240/58.py",
+"api":"https://dl.kstore.dev/download/8240/58.py",
 "changeable":1
 },
 {
@@ -1997,7 +1997,7 @@ $35#其他剧$25||内地综艺$27#港台综艺$28#日本综艺$29#韩国综艺$3
       "quickSearch": 1,
       "changeable": 1,
        "playerType": 2,
-      "ext": "http://d.kstore.dev/download/8240/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C.js"
+      "ext": "https://dl.kstore.dev/download/8240/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C.js"
     },
     
   {
@@ -2028,7 +2028,7 @@ $35#其他剧$25||内地综艺$27#港台综艺$28#日本综艺$29#韩国综艺$3
       "quickSearch": 1,
       "changeable": 1,
        "playerType": 2,
-      "ext": "http://d.kstore.dev/download/8240/%E5%A4%A7%E5%B8%88%E5%85%84.js"
+      "ext": "https://dl.kstore.dev/download/8240/%E5%A4%A7%E5%B8%88%E5%85%84.js"
     },
     
     

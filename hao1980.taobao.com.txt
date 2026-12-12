@@ -134,7 +134,46 @@
 "changeable":0
 },
 
+{
+        "key": "PY2影视",
+        "name": "🏅金牌2┃P影视🏅",
+        "type": 3,
+        "api":"https://dl.kstore.dev/download/8240/jiabaide_spider_fixed%E9%87%91%E7%89%8C.py",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "changeable": 1,
+        "ext": {
+            "site": "https://www.jiabaide.cn,https://www.hkybqufgh.com,https://www.sizhengxt.com,https://0996zp.com,https://9zhoukj.com/,https://www.sizhengxt.com,https://www.tjrongze.com,https://www.jiabaide.cn,https://cqzuoer.com"
+        }
+    },
+   {  "key": "1drpy_js_  瓣",
+  "name": "🇨🇳厂长资源修复[js]", 
+  "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/drpy2.min.js",
+          "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "changeable": 0,
+       "playerType": 2,
+      "ext": "https://dl.kstore.dev/download/8240/%E5%8E%82%E9%95%BF%E8%B5%84%E6%BA%90-OK%E5%BD%B1%E8%A7%86%E6%BA%90.js"},
 
+
+
+{
+        "key": "PY影视",
+        "name": "🏅金牌┃P影视🏅",
+        "type": 3,
+        "api":"https://fastly.jsdelivr.net/gh/xiaoshuangdashu/yang@main/%E9%87%91%E7%89%8C.py",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "changeable": 1,
+        "playerType":2,
+        "ext": {
+            "site": "https://www.jiabaide.cn,https://www.hkybqufgh.com,https://www.sizhengxt.com,https://0996zp.com,https://9zhoukj.com/,https://www.sizhengxt.com,https://www.tjrongze.com,https://www.jiabaide.cn,https://cqzuoer.com"
+        }
+    },
 
 
 {"key":"csp_XBiuGimyTW","name":"🇹🇼｜劇迷｜TW(XB)",
